@@ -1,0 +1,6 @@
+services:
+  frontend:
+    environment:
+      REQUIRE_LOGIN: "true"
+    volumes:
+      - ./.streamlit/secrets.toml:/app/.streamlit/secrets.toml:ro
